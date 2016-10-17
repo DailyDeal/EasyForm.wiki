@@ -29,8 +29,7 @@ Before rendering your first form we have to define a schema. Based on that schem
 var schema = {
   title: {
     type: String,
-    label: "Title",
-    max: 200
+    label: "Title"
   }
 }
 ```
