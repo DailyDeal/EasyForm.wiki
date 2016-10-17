@@ -1,11 +1,18 @@
 The text field input handles single-line text entered by the user and it's the default field type of EasyForm. If there is no field type definition in your schema or the defined field type is not recognized it will fallback to this field type.
 
-## Schema Definition
+## Basic Usage
 
 ```js 
 { 
-  type: 'text' // or: String
+  firstname : {
+    type: 'text'
+    label: 'Firstname'
+  }
 }
+```
+
+```jsx
+<EasyInput name='firstname'>
 ```
 
 ## Advanced Usage
