@@ -34,7 +34,7 @@ var schema = {
 }
 ```
 
-Now to show your first form you just have to render the EasyForm component with your schema as parameter.
+To actually show your first form you just have to render the EasyForm component with your attached schema, like this:
 
 ```jsx
 <EasyForm schema=schema />
