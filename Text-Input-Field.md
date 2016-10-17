@@ -27,7 +27,7 @@ The text field input handles single-line text entered by the user and it's the d
 |autofocus|`Boolean`|This Boolean attribute lets you specify that a form control should have input focus when the page loads, unless the user overrides it, for example by typing in a different control. Only one form element in a document can have the autofocus attribute, which is a Boolean. It cannot be applied if the type attribute is set to hidden (that is, you cannot automatically set focus to a hidden control).|
 |disabled|`Boolean`|This Boolean attribute indicates that the form control is not available for interaction. In particular, the click event will not be dispatched on disabled controls. Also, a disabled control's value isn't submitted with the form.|
 |maxLength|`Number`|This attribute specifies the maximum number of characters (in Unicode code points) that the user can enter. It can exceed the value of the size attribute. If it is not specified, the user can enter an unlimited number of characters. Specifying a negative number results in the default behavior; that is, the user can enter an unlimited number of characters. The constraint is evaluated only when the value of the attribute has been changed.|
-|minlength|`Number`|This attribute specifies the minimum number of characters (in Unicode code points) that the user can enter.|
+|minLength|`Number`|This attribute specifies the minimum number of characters (in Unicode code points) that the user can enter.|
 |hidden|`Boolean`||
 |autosave|`Boolean`||
 |spellcheck|`Boolean`|Setting the value of this attribute to `true` indicates that the element needs to have its spelling and grammar checked. The value `false` indicates that the element should not be checked.|
