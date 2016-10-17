@@ -11,7 +11,7 @@ The text field input handles single-line text entered by the user and it's the d
 ## Advanced Usage
 
 ```jsx
-<EasyInput name='title' type='text'>
+<EasyInput name='firstname' type='text' label='Firstname' value=value>
 ```
 
 |Option|Type|Description|
