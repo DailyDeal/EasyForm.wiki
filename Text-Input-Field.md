@@ -39,4 +39,7 @@ The text field input handles single-line text entered by the user and it's the d
 |size|`Number`|The initial size of the control. This value is in an integer number of characters. In addition, the size must be greater than zero. If you don't specify a size, a default value of 20 is used.|
 |actions|`Object`|`{ onClick: function(event) {} }`|
 
+## Validation 
+...
+
 
