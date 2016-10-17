@@ -17,13 +17,13 @@ For more advanced use-cases you can fine tune every single aspect of your form b
 
 ## Installation
 
-``` 
+```CoffeeScript
 $ npm install easyform 
 ```
 
 ## Basic Usage
 
-Before rendering your first form we have to define a schema. Based on that schema EasyForm will automatically render your form. EasyForm supports multiple [schema types](#). Let's start with the most basic schema syntax:
+Before rendering your first form you have to define a schema. Based on that schema EasyForm will automatically render your form. EasyForm supports multiple [schema types](#). Let's start with the most basic schema syntax:
 
 ```js
 var schema = {
@@ -46,9 +46,35 @@ To actually show your first form you just have to render the EasyForm component 
 
 
 
-## Input Field Types
+### Input Field Types
 
+EasyForm support by default all HTML5 input field types and you may add your own field types. By default those input field types are supported:
 
+* button
+* color
+* contenteditable
+* date
+* datetime
+* datetime-local
+* email
+* file
+* hidden
+* image
+* month
+* number
+* password
+* radio
+* range
+* reset
+* search
+* select
+* submit
+* tel
+* text
+* textarea
+* time
+* url
+* week
 
 
 ## Advanced Options
